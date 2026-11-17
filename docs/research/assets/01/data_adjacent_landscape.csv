@@ -1,0 +1,8 @@
+Tool,Natural-language claim binding,Git before/after snapshot,Independent execution,Hard test rerun,Diff coverage,Tamper-evident receipt
+SWE-bench harness,0,1,1,1,0,0
+Terminal-Bench,0,0,1,1,1,0
+OpenHands QA,1,0,1,1,0,0
+mutation testing,0,0,1,1,0,0
+coverage.py / diff-cover,0,0,1,0,1,0
+SLSA / in-toto / sigstore,0,0,0,0,0,1
+gitleaks / trufflehog,0,0,0,0,0,0

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unmachine"
+version = "0.1.0"
+description = "Differential diagnosis of ambient machine dependencies for any command"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["reproducibility", "ci", "diagnostics", "environment", "offline"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+unmachine = "unmachine.cli:main"
+
+# No project URLs are declared: this source tree has no published repository.
+# Adding a placeholder URL here would be a fabricated link, not metadata.
+
+[tool.setuptools.packages.find]
+where = ["src"]

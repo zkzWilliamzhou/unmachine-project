@@ -1,0 +1,30 @@
+usage: unmachine [-h] [--verify FILE] [--json] [--out FILE]
+                 [--timeout TIMEOUT] [--max-output-bytes MAX_OUTPUT_BYTES]
+                 [--matrix {all,quick}] [--include ID] [--exclude ID]
+                 [--trace-python] [--project-root DIR] [--version]
+                 ...
+
+Diagnose which ambient machine state a command depends on. A differential diagnostic, not a sandbox.
+
+positional arguments:
+  command               command and arguments, preceded by --
+
+options:
+  -h, --help            show this help message and exit
+  --verify FILE         verify a sealed receipt
+  --json                print only the JSON receipt to stdout
+  --out FILE            write the receipt to a file
+  --timeout TIMEOUT     wall clock seconds per run (default 30)
+  --max-output-bytes MAX_OUTPUT_BYTES
+                        captured stdout/stderr budget (default 1048576)
+  --matrix {all,quick}  all nine factors, or a four-factor quick set
+  --include ID          add a variant id (repeatable)
+  --exclude ID          remove a variant id (repeatable)
+  --trace-python        opt-in Python open() observation; limited scope
+  --project-root DIR    directory copied into each run (default cwd)
+  --version             show program's version number and exit
+
+Run a command: unmachine -- pytest -q
+Check a receipt: unmachine --verify receipt.json
+Options must appear before the -- boundary.
+Exit codes: 0 no dependency, 1 dependency found, 2 inconclusive/error, 3 nondeterministic, 4 bad receipt.

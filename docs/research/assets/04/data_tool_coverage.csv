@@ -1,0 +1,8 @@
+Tool,Category,Varies_environment,Runs_arbitrary_command,Ablation_matrix,Causal_receipt,Isolation_strength
+reprotest,Build reproducibility,Yes,No,No,No,Strong
+Bazel sandbox,Build enforcement,Partial,No,No,Partial,Strong
+Nix/Guix,Declarative environments,Yes,No,No,Partial,Strong
+Docker/Podman,Deployment containers,Yes,No,No,No,Strong
+tox/nox,Test environments,No,No,No,No,Strong
+strace,System-call tracing,No,Yes,No,No,Strong
+unmachine proposal,Ambient-cause diagnosis,Proposed,Proposed,Proposed,Proposed,Claimed pure-Python

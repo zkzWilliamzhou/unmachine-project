@@ -1,0 +1,10 @@
+Tool,Natural-language claim binding,Git before/after snapshot,Independent clean copy execution,Test rerun ignoring agent output,Diff coverage,Test-file weakening detection,Tamper-evident receipt,Hard FABRICATED verdict
+Proposed concept,1,1,1,1,1,1,1,1,Concept specification
+Agent Countercheck,1,1,1,1,1,1,0,1,github.com/datacrate360/agent-countercheck
+AgentTX,1,1,1,0,0,1,1,0,github.com/aliengineering-byte/agenttx
+OpenHarnX,1,0,1,1,1,1,0,0,github.com/rupeshpoojary9/OpenHarnX
+claimcheck,1,0,0,1,1,1,0,0,github.com/ojuschugh1/claimcheck
+ProofRun,1,1,1,0,0,1,0,0,github.com/yebiguo/proofrun
+ProofPack,1,1,0,1,0,1,0,0,Search-result marketing page
+WTF agent-wtf,1,1,1,1,1,1,0,0,Search-result marketing page
+nocap,1,1,1,0,0,1,0,0,npm @zoeyx/nocap
